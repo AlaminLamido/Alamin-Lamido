@@ -43,6 +43,6 @@ Research focus: Agricultural and food-waste-derived biochar materials for oil sp
 
 Connect
 
-LinkedIn: [Add your LinkedIn URL]
+LinkedIn: https://www.linkedin.com/in/khamislamido?utm_source=share_via&utm_content=profile&utm_medium=member_ios 
 
-Email: [Add your professional email]
+Email: alamin.khamis@strath.ac.uk
